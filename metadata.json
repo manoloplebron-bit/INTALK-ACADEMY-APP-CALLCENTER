@@ -1,0 +1,6 @@
+{
+  "name": "InTalk Academy",
+  "description": "Interactive corporate training platform for customer validation, finance console review, and support agent performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
